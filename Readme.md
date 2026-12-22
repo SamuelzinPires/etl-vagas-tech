@@ -99,3 +99,4 @@ A primeira versão (24/02/2026) raspava o HTML da página com **BeautifulSoup**.
 - **Senioridade por trecho de palavra:** a regra procura `jr`, `pl` e `sr` em qualquer parte do título. Com isso, palavras como "Plataforma" e "Aplicações" fazem a vaga cair como Pleno, inclusive quando o título também diz Sênior (o teste de Pleno vem antes). A correção seria procurar palavras inteiras, com regex e `\b`.
 - **Sem deduplicação:** se a mesma vaga aparecer em duas páginas (a lista pode mudar durante a extração), ela entra duas vezes.
 - **Sem histórico:** cada execução substitui o resultado anterior, então não dá para comparar o mercado entre datas.
+- **Endpoint sem garantia:** o projeto usa o endpoint de busca do portal da Gupy, que é público mas não é uma API com contrato garantido. Ele pode mudar ou deixar de responder, e por isso o resultado de 643 vagas é o da execução de março/2026.
